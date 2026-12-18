@@ -1,0 +1,7 @@
+*.dll
+*.MPQ
+*.mpq
+*.o
+*.log
+__pycache__/
+tmp.bin

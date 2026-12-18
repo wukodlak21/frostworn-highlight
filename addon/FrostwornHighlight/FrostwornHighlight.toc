@@ -1,0 +1,5 @@
+## Interface: 30300
+## Title: Frostworn Highlight
+## Notes: Ring under your feet and outline around your character. /hl
+## SavedVariables: FrostwornHighlightDB
+FrostwornHighlight.lua
